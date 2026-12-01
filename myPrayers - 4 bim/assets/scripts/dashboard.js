@@ -2,7 +2,7 @@ let logoutBtn = document.getElementById("logoutBtn");
 
 logoutBtn.addEventListener("click", function () {
     if (confirm("Você deseja realmente sair?")) {
-        logoutBtn.href = "/index?action=logout";
+        logoutBtn.href = "/index.php?action=logout";
     } else {
         logoutBtn.href = "";
     }

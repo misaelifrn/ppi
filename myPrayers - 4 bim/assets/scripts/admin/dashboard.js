@@ -1,13 +1,15 @@
 let logoutBtn = document.getElementById("logoutBtn");
 
-logoutBtn.addEventListener("click", function (event) {
-    if (confirm("Você deseja realmente sair?")) {
-        logoutBtn.href = "/index?action=logout";
-    } else {
-        event.preventDefault();
-        logoutBtn.href = "";
-    }
-});
+if (logoutBtn) {
+    logoutBtn.addEventListener("click", function () {
+        if (confirm("Você deseja realmente sair?")) {
+            logoutBtn.href = "/index.php?action=logout";
+        } else {
+            // event.preventDefault();
+            logoutBtn.href = "";
+        }
+    });
+}
 
 let filterUserInput = document.getElementById("filterUserInput");
 let filterUserBtn = document.getElementById("filterUserBtn");

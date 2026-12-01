@@ -158,6 +158,9 @@
     <a href="" class="logout-btn" id="logoutBtn">
         <img src="/../assets/images/icons/door.svg" alt="door.svg">
     </a>
+    <!-- <a href="" class="logout-btn" id="logoutBtn">
+        <img src="/../assets/images/icons/door.svg" alt="door.svg">
+    </a> -->
 
     <!-- <script src="/../assets/scripts/script.js"></script> -->
     <script src="/../assets/scripts/admin/dashboard.js"></script>

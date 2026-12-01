@@ -36,7 +36,7 @@ CREATE TABLE intencao(
 */
 
 INSERT INTO user (name, email, password) 
-VALUES ('Admin', 'admin@gmail.com', '$2y$10$V6RyQlM/Usmi2ryNmp1BfOf9ir2Cy1nb705NUVRBX5dx/m3q8DuCq');
+VALUES ('Admin', 'admin@gmail.com', '$2y$10$/BTOUudhhlXcgkFPoO6TpOaBySpghokWpWXh9ZakkICbIfYHF0tme');
 
 -- INSERT INTO user (name, email, password) 
 -- VALUES ('Misael', 'misael@gmail.com', '$2y$10$6fQ5fdR4sPrvMPb3qHUFj.eOND16YnW5wCzsGaKvMrVLRgysQLpg6');

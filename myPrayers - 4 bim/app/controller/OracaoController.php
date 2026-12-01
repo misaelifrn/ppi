@@ -1,6 +1,6 @@
 <?php 
 
-    require_once __DIR__.'/../model/oracao.php';
+    require_once __DIR__.'/../model/Oracao.php';
 
     class OracaoController {
 
